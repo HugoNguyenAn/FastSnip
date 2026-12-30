@@ -131,32 +131,7 @@ Optional flags:
 
 ---
 
-## Project Structure
 
-```text
-FastSnip/
-├── src/
-│   ├── HookHost.cs                # Entry point, tray icon, global keyboard/mouse hooks
-│   ├── SnipOverlay.cs             # Region/window snap overlay & gesture triggers
-│   ├── ScrollCaptureController.cs # Floating WS_EX_NOACTIVATE HUD & wheel loop
-│   ├── ScrollStitcher.cs          # unsafe LockBits 64-bit row-hash stitcher
-│   ├── EditorForm*.cs             # Annotation editor, toolbar & actions
-│   ├── ViewportCanvas.cs          # Pan/zoom viewport
-│   ├── DirectManipulation.cs      # Windows DirectManipulation COM wrapper
-│   ├── TouchpadTapWatcher.cs      # Raw Input 3-finger touchpad tap detector
-│   ├── ToastForm.cs               # Post-capture toast & tray hover preview
-│   ├── ScreenshotHelper.cs        # Categorization, SHA-256 dedupe, draft helpers
-│   ├── ModelsAndConfig.cs         # SnipConfig & INI parser
-│   ├── Native.cs                  # Win32 / DWM / GDI / SendInput P/Invokes
-│   └── AssemblyInfo.cs            # Assembly metadata & version (1.1.1.0)
-├── scripts/
-│   ├── check_dpi_ui.ps1           # Static DPI audit helper
-│   └── verify_dpi_runtime.ps1     # Runtime manifest verification
-├── app.manifest                   # PerMonitorV2 DPI manifest
-├── config.ini                     # Default user configuration
-├── FastSnip.ico                   # Application icon
-└── build.ps1                      # One-command build using built-in csc.exe
-```
 
 ---
 
