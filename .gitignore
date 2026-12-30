@@ -1,0 +1,22 @@
+# Build outputs
+FastSnip.exe
+*.dll
+*.pdb
+*.exe.config
+dist/
+verify_out/
+
+# Local caches & logs
+*.log
+graphify-out/
+backup/
+__pycache__/
+*.pyc
+
+# Editor / OS files
+.vs/
+.vscode/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
